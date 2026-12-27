@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Click Nail Supply | Professional nail supplies in Atlanta</title>
+<meta name="description" content="Gel polish, dip powder, nail tools and salon equipment from the brands nail techs trust.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 26V14C8 7 12 2 16 2s8 5 8 12v12q-8 6-16 0Z' fill='%2378020d'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/LibreBaskerville-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>
+/* Runs before first paint so returning visitors never see the welcome page flash. */
+(function () {
+  var d = document.documentElement, seen = /(?:^|; )cns_welcomed=1/.test(document.cookie);
+  try { seen = seen || localStorage.getItem('cns_welcomed') === '1'; } catch (e) {}
+  d.classList.add('js');
+  if (!seen || /[?&]welcome\b/.test(location.search)) { d.classList.add('show-welcome'); setTimeout(function () { d.classList.remove('show-welcome'); }, 9000); } /* never lock the page if a script fails */
+})();
+</script>
+</head>
+<body>
+
+<div class="welcome" id="welcome" role="status">
+  <div class="door door-l"></div>
+  <div class="door door-r"></div>
+  <svg class="welcome-stroke" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+    <path pathLength="1" d="M-80 470 C 180 120 330 90 420 250 S 560 560 730 330 S 1000 60 1290 190"/>
+  </svg>
+  <div class="welcome-in">
+    <img class="clicky" src="assets/img/clicky-welcome.webp" width="520" height="433" alt="Clicky, the Click Nail Supply mascot, waving hello">
+    <img class="w-logo" src="assets/img/logo.png" width="900" height="419" alt="Click Nail Supply">
+    <h2 id="welcome-title">Come in, pick a color.</h2>
+    <p>One Click. Everything for nail and beauty professionals.</p>
+    <i class="w-line" aria-hidden="true"></i>
+  </div>
+</div>
+
+<div id="page">
+<a class="skip" href="#main">Skip to content</a>
+<p class="bar">Christmas sale: 15% off orders of $199 or more with code <b>GIFT15</b>. <a href="shop.html?c=christmas-sale">Shop now</a></p>
+
+<header class="head">
+  <div class="wrap head-row">
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12"/></svg><span>Menu</span>
+    </button>
+    <a class="logo" href="index.html"><img src="assets/img/logo.png" width="900" height="419" alt="Click Nail Supply home"></a>
+    <form class="find" action="shop.html" role="search"><input type="search" name="q" id="site-q" placeholder="Search products" aria-label="Search products" autocomplete="off"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg></button></form>
+    <nav class="nav" aria-label="Main">
+      <a href="shop.html?c=latest">Best sellers</a>
+      <a href="shop.html?c=new-arrival">New</a>
+      <a href="index.html#shade-lab">Try a shade</a>
+      <a href="shop.html?c=brand">Brands</a>
+      <a href="shop.html?c=collections-n/nail-bundle-deals">Bundle deals</a>
+    </nav>
+    <button class="icon-btn" id="cart-btn" type="button" aria-expanded="false" aria-controls="cart">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="sr">Cart, items:</span><b id="cart-count">0</b>
+    </button>
+  </div>
+  <div class="cart" id="cart" hidden>
+    <h2>Your cart</h2>
+    <img class="clicky cart-clicky" src="assets/img/clicky-shop.webp" width="520" height="410" alt="" loading="lazy">
+    <ul id="cart-list"></ul>
+    <p id="cart-total"></p>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <svg class="hero-photo" viewBox="0 0 1431 748" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Two manicured hands tying a gold ribbon on a red gift box">
+    <defs><clipPath id="hero-nails"></clipPath>
+      <filter id="gray"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="1.9" intercept="-.62"/><feFuncG type="linear" slope="1.9" intercept="-.62"/><feFuncB type="linear" slope="1.9" intercept="-.62"/></feComponentTransfer></filter></defs>
+    <image href="assets/img/hero-hands.webp" width="1431" height="748"/>
+    <g id="hero-paint"></g>
+    <g clip-path="url(#hero-nails)" class="hero-gloss"><image href="assets/img/hero-hands.webp" width="1431" height="748" filter="url(#gray)"/></g>
+  </svg>
+  <div class="wrap hero-in">
+    <h1>New year,<br><em>new set.</em></h1>
+    <p>Gel, dip, tools and salon equipment from the brands nail techs trust. Tap a color and watch the manicure change.</p>
+    <div class="dots" id="hero-dots" role="group" aria-label="Change the nail color"></div>
+    <div class="row">
+      <a class="btn btn-light" href="#best-sellers">Shop now</a>
+      <a class="link" href="#shade-lab">Try every shade</a>
+    </div>
+  </div>
+  <svg class="drip" id="drip" aria-hidden="true"><path class="drip-body"/><path class="drip-shine"/></svg>
+</section>
+
+<section class="wrap sec intro" id="categories">
+  <div class="intro-top reveal">
+    <h2 class="big">Everything you need for <em class="brushed">complete beauty</em></h2>
+    <p>From trending colors to pro-grade tools. Authentic nail supplies with fast shipping nationwide.</p>
+  </div>
+  <div class="bento">
+    <a class="tile t1 reveal" href="shop.html?c=dip-gel-nail-polish/gel-polish"><img src="assets/img/l-bottles.webp" alt="" loading="lazy"><span><b>Gel</b>OPI, DND, Gelish, CND Shellac</span></a>
+    <a class="tile t2 reveal" href="shop.html?c=machines-equipments-n"><img src="assets/img/l-drill.webp" alt="" loading="lazy"><span><b>Machines &amp; Equipments</b>E-files, lamps, dust collectors</span></a>
+    <div class="tile count reveal" id="count">
+      <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M100 60C70 10 20 10 28 40s50 26 72 20c22 6 64 10 72-20S130 10 100 60Zm0 0c-6 22-22 40-38 50m38-50c6 22 22 40 38 50"/></svg>
+      <p id="count-label">New Year sets</p>
+      <strong id="count-num"></strong>
+      <p id="count-unit"></p>
+    </div>
+    <a class="tile t3 reveal" href="shop.html?c=shop-n/tools-implements"><img src="assets/img/l-desk.webp" alt="" loading="lazy"><span><b>Tools &amp; Implements</b>Files, nippers, brushes</span></a>
+    <a class="tile t4 reveal" href="shop.html?c=collections-n/nail-bundle-deals"><img src="assets/img/l-kit.webp" alt="" loading="lazy"><span><b>Bundle Deals</b>Full sets and kits</span></a>
+  </div>
+
+  <div class="dir">
+    <section class="reveal"><h3><a href="shop.html?c=shop-n">Shop</a></h3><ul><li><a href="shop.html?c=shop-n/acrylics">Acrylics</a></li><li><a href="shop.html?c=shop-n/nail-art">Nail Art</a></li><li><a href="shop.html?c=shop-n/manicure-pedicure">Manicure &amp; Pedicure</a></li><li><a href="shop.html?c=shop-n/salon-essentials">Salon Essentials</a></li><li><a href="shop.html?c=shop-n/tools-implements">Tools &amp; Implements</a></li><li><a href="shop.html?c=shop-n/waxing">Waxing</a></li><li><a href="shop.html?c=shop-n/eyelash">Lashes</a></li><li><a href="shop.html?c=shop-n/tips">Tips</a></li><li><a href="shop.html?c=shop-n/disposibles-sanitation">Disposables</a></li></ul></section>
+    <section class="reveal"><h3><a href="shop.html?c=dip-gel-nail-polish">Dip &amp; Gel Nail Polish</a></h3><ul><li><a href="shop.html?c=dip-gel-nail-polish/gel-polish">Gel</a></li><li><a href="shop.html?c=dip-gel-nail-polish/nail-polish-n">Nail Lacquer</a></li><li><a href="shop.html?c=dip-gel-nail-polish/dip-system-n">Dip System</a></li><li><a href="shop.html?c=dip-gel-nail-polish/top-base-coat-n">Top &amp; Base Coat</a></li><li><a href="shop.html?c=matching-duo-n">Matching Duo</a></li><li><a href="shop.html?c=matching-duo-trio/matching-trio-n">Matching Trio</a></li></ul></section>
+    <section class="reveal"><h3><a href="shop.html?c=gel-x">Gel Extension</a></h3><ul><li><a href="shop.html?c=shop-n/builder-gel">Builder Gel</a></li><li><a href="shop.html?c=shop-n/soft-gel">Soft Gel</a></li><li><a href="shop.html?c=gel-x">Aprés Gel-X®</a></li></ul></section>
+    <section class="reveal"><h3><a href="shop.html?c=machines-equipments-n">Machines &amp; Equipments</a></h3><ul><li><a href="shop.html?c=machines-equipments-n/corded-e-files">Corded E-Files</a></li><li><a href="shop.html?c=machines-equipments-n/cordless-e-files">Cordless E-Files</a></li><li><a href="shop.html?c=machines-equipments-n/led-lamp">LED Lamps</a></li><li><a href="shop.html?c=machines-equipments-n/dust-collector">Dust Collector</a></li><li><a href="shop.html?c=machines-equipments-n/towel-warmers">Towel Warmers</a></li></ul></section>
+  </div>
+  <p class="center"><button class="btn" type="button" data-open-menu>Browse all categories</button></p>
+</section>
+
+<section class="lab" id="shade-lab">
+  <div class="wrap sec">
+    <div class="lab-head reveal">
+      <h2 class="big">Spin the wheel, <em class="brushed">wear the shade</em></h2>
+      <p>Compare colors across 10 brands. Pick a tip to paint the hand, then see the closest match from the others. Screen colors are close, not exact.</p>
+    </div>
+    <div class="lab-grid">
+      <div class="stage">
+        <svg id="hand" viewBox="60 0 560 760" role="img" aria-label="Hand preview wearing the selected shade"></svg>
+        <ul class="worn" id="worn" aria-label="Shades on this hand"></ul>
+      </div>
+      <div class="wheel-side">
+        <div class="finder">
+          <div class="tabs" id="brand-tabs" role="group" aria-label="Brand"></div>
+          <label class="search"><span class="sr">Search shades by name or code</span><input id="shade-search" type="search" placeholder="Search name or code" autocomplete="off"></label>
+        </div>
+        <div class="tabs fam" id="families" role="group" aria-label="Color family"></div>
+        <div class="wheel-box">
+          <div class="wheel" id="wheel" role="group" aria-label="Shades"></div>
+          <div class="hub" aria-live="polite">
+            <span id="shade-fam"></span>
+            <strong id="shade-name"></strong>
+          </div>
+        </div>
+        <div class="wheel-actions">
+            <div class="pager"><button id="prev" type="button" aria-label="Previous shades"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><span id="page-no"></span><button id="next" type="button" aria-label="More shades"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+            <button class="btn btn-small btn-line" id="surprise" type="button">Surprise me</button>
+            <button class="btn btn-small" id="buy-shade" type="button">Add to cart</button>
+        </div>
+      </div>
+      <div class="matches">
+        <h3>Same color, other brands</h3>
+        <div id="matches"></div>
+      </div>
+      <div class="controls">
+        <fieldset><legend>Finish</legend><div class="pills" id="finishes"></div></fieldset>
+        <fieldset><legend>Nail shape</legend><div class="pills" id="shapes"></div></fieldset>
+        <fieldset><legend>Skin tone</legend><div class="dots" id="skins"></div></fieldset>
+        <label class="switch"><input type="checkbox" id="mix"><i></i><span><b>Mix and match</b>Tap one nail at a time to paint it</span></label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" id="best-sellers">
+  <div class="deal reveal">
+    <img class="clicky" src="assets/img/clicky-promo.webp" width="520" height="431" alt="Clicky with a megaphone" loading="lazy">
+    <div><p class="bubble">15% off $199+ with code GIFT15</p><h2>Best sellers</h2></div>
+  </div>
+  <div class="products" id="products"></div>
+  <p class="center"><a class="btn" href="shop.html?c=latest">See all best sellers</a></p>
+</section>
+
+<section class="wrap offers" aria-label="Deals by discount">
+  <a class="reveal" href="shop.html?c=50-off"><b>50%</b> off</a><a class="reveal" href="shop.html?c=40-off"><b>40%</b> off</a><a class="reveal" href="shop.html?c=30-off"><b>30%</b> off</a>
+</section>
+
+<section class="brands" id="brands">
+  <div class="wrap sec">
+    <h2 class="center reveal">Shop by brands</h2>
+    <p class="center lead reveal">Gel polish, dip powder, acrylic, tools and salon essentials at wholesale prices.</p>
+    <ul class="tips">
+      <li class="reveal"><a href="shop.html?c=brand/apres"><img src="assets/img/b-apres.webp" alt="Aprés"></a></li>
+      <li class="reveal"><a href="shop.html?c=brand/dnd"><img src="assets/img/b-dnd.webp" alt="DND"></a></li>
+      <li class="reveal"><a href="shop.html?c=brand/notpolish"><img src="assets/img/b-notpolish.webp" alt="NotPolish"></a></li>
+      <li class="reveal"><a href="shop.html?c=brand/cnd"><img src="assets/img/b-cnd.webp" alt="CND"></a></li>
+      <li class="reveal"><a href="shop.html?c=brand/gena"><img src="assets/img/b-gena.webp" alt="Gena"></a></li>
+      <li class="reveal"><a href="shop.html?c=brand/wave-gel"><img src="assets/img/b-wavegel.webp" alt="Wave Gel"></a></li>
+    </ul>
+    <p class="center"><a class="btn btn-light" href="shop.html?c=brand">See all brands</a></p>
+  </div>
+</section>
+
+<section class="wrap sec" id="collections">
+  <h2 class="center reveal">New in the shop</h2>
+  <div class="products" id="arrivals"></div>
+  <div class="bans">
+    <a class="reveal" href="shop.html?c=collections-n/hang-nail"><img src="assets/img/ban-hang.webp" width="1320" height="400" alt="Hang Pure Holiday Cat Eye: Merry Christmas, 18 shades, and Happy Holiday, 12 shades" loading="lazy"></a>
+    <a class="reveal" href="shop.html?c=collections-n/dnd/hema-free-duo"><img src="assets/img/ban-dnd.webp" width="1320" height="400" alt="DND HEMA and TPO free gel and lacquer duos, 288 shades" loading="lazy"></a>
+    <a class="reveal" href="shop.html?c=collections-n/phoenix-builder-gel"><img src="assets/img/ban-phoenix.webp" width="1320" height="400" alt="Phoenix Flexi builder gels, brush-on and in-jar formulas" loading="lazy"></a>
+    <a class="reveal" href="shop.html?c=shop-n/manicure-pedicure"><img src="assets/img/ban-pedi.webp" width="1320" height="400" alt="Elevate every pedicure: the pedicure collection" loading="lazy"></a>
+    <a class="reveal" href="shop.html?c=shop-n/eyelash"><img src="assets/img/ban-lashes.webp" width="1320" height="400" alt="We also have lashes" loading="lazy"></a>
+    <a class="reveal" href="shop.html?c=collections-n/pla"><img src="assets/img/ban-pla.webp" width="1320" height="400" alt="PLA Icon, 252 gel colors, and The Nail Bender, 36 gel colors" loading="lazy"></a>
+  </div>
+  <div class="cols">
+    <a class="col reveal" href="shop.html?c=collections-n/dnd/diva-9d-cat-eye"><div><img src="assets/img/c-jungle.webp" alt="White polish bottles on moss among tropical leaves" loading="lazy"></div><h3>DIVA 9D Cat Eye</h3></a>
+    <a class="col reveal" href="shop.html?c=collections-n/dc/dc-collection-13-sheer"><div><img src="assets/img/c-sheer.webp" alt="Sheer pink and cream polish on satin" loading="lazy"></div><h3>DC Collection #13 Sheer</h3></a>
+    <a class="col reveal" href="shop.html?c=collections-n/dc"><div><img src="assets/img/c-autumn.webp" alt="Green and terracotta polish among small pumpkins" loading="lazy"></div><h3>DC collections</h3></a>
+  </div>
+</section>
+
+<section class="wrap" id="wholesale">
+  <div class="whole reveal">
+    <div>
+      <h2>Wholesale, without the paperwork</h2>
+      <p>No application and no business license. Wholesale prices show at checkout, with bulk pricing on larger quantities.</p>
+      <a class="btn btn-light" href="mailto:orders@lanailsupplies.com?subject=Bulk%20order">Ask about a bulk order</a>
+    </div>
+    <img src="assets/img/shoulder.webp" alt="Hand with deep red almond nails resting on a shoulder" loading="lazy">
+  </div>
+</section>
+
+<ul class="wrap perks">
+  <li class="reveal"><img class="clicky" src="assets/img/clicky-deliver.webp" width="520" height="494" alt="" loading="lazy"><b>Free shipping over $49</b>Continental US, 3 to 5 business days</li>
+  <li class="reveal"><img class="clicky" src="assets/img/clicky-care.webp" width="520" height="486" alt="" loading="lazy"><b>15-day returns</b>On unused items that qualify</li>
+  <li class="reveal"><img class="clicky" src="assets/img/clicky-hero.webp" width="600" height="491" alt="" loading="lazy"><b>Genuine stock</b>Authorized reseller for DND and OPI</li>
+  <li class="reveal"><img class="clicky" src="assets/img/clicky-advise.webp" width="520" height="467" alt="" loading="lazy"><b>150+ brands</b>One order, one invoice</li>
+</ul>
+
+<section class="story">
+  <div class="wrap sec">
+    <h2 class="reveal">Family owned for <em class="brushed">25 years</em></h2>
+    <p class="lead reveal">Cathy opened her first nail supply store to support the Vietnamese community and women building their own businesses. Three generations later, we still stock the brands salons work with and get them to you from Buford Highway in Atlanta. <a href="info.html#about">Read our story</a></p>
+    <div class="quotes">
+      <figure class="reveal"><blockquote>I loved this store. Owner is very helpful. Lots of Goodies n Good Customer Skills</blockquote><figcaption>Rosa Ivette Nieves</figcaption></figure>
+      <figure class="reveal"><blockquote>The employees are more than happy to help you locate anything or answer questions you may have about products.</blockquote><figcaption>piscesboy76</figcaption></figure>
+      <figure class="reveal"><blockquote>Needed a good bit of items and Andrew was able to help me with them all. Great prices and amazing selection.</blockquote><figcaption>Kinsey Vess</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec blog">
+  <h2 class="reveal">From the blog</h2>
+  <ul>
+    <li class="reveal"><a href="https://www.lanailsupplies.com/blog/post/blue-nails.html">Blue Nails: 20 Ideas From Icy Baby Blue to Navy</a><span>December 14, 2026</span></li>
+    <li class="reveal"><a href="https://www.lanailsupplies.com/blog/post/january-nails.html">January Nails 2027: 25 Ideas, Colors &amp; Designs</a><span>December 11, 2026</span></li>
+    <li class="reveal"><a href="https://www.lanailsupplies.com/blog/post/ombre-nails.html">Ombre Nails: 20 Designs and How to Do Them at Home</a><span>December 7, 2026</span></li>
+  </ul>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <div><img src="assets/img/logo.png" width="900" height="419" alt="Click Nail Supply"></div>
+    <div><h2>Visit us</h2><address><a href="https://goo.gl/maps/wRCipVrkyxZvQa9cA">4809 Buford Hwy, Atlanta, GA 30341</a></address>
+      <dl><dt>Mon to Thu</dt><dd>9:30 AM to 6:00 PM</dd><dt>Friday</dt><dd>9:30 AM to 4:00 PM</dd><dt>Saturday</dt><dd>Closed</dd><dt>Sunday</dt><dd>9:00 AM to 6:00 PM</dd></dl></div>
+    <div><h2>Contact</h2><a href="tel:+14705508432">+1 470 550 8432</a><a href="mailto:orders@lanailsupplies.com">orders@lanailsupplies.com</a><a href="https://www.facebook.com/LANailSupply">Facebook</a><a href="https://www.instagram.com/lanailsupplies/">Instagram</a><a href="https://in.pinterest.com/lanailsupplies/">Pinterest</a><a href="https://twitter.com/lanailsupplies">Twitter</a></div>
+    <nav aria-label="Footer"><h2>Help</h2><a href="shop.html">All categories</a><a href="info.html#about">About us</a><a href="info.html#shipping">Shipping</a><a href="info.html#returns">Returns</a><a href="info.html#faq">FAQ</a><a href="https://www.lanailsupplies.com/terms">Terms</a><a href="https://www.lanailsupplies.com/privacy">Privacy</a></nav>
+  </div>
+  <p class="wrap legal">© 2026 Click Nail Supply LLC. All rights reserved.</p>
+</footer>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="js/categories.js"></script>
+<script src="js/products.js"></script>
+<script src="js/site.js"></script>
+<script src="js/shades.js"></script>
+<script src="js/nails.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
